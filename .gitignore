@@ -1,1 +1,8 @@
+.nojekyll
 DEPLOYMENT.md
+
+info.md
+.claude/tmp/
+.claude/
+NOTES.md
+CLAUDE.md

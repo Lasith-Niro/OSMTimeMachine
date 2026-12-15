@@ -89,6 +89,3 @@ This project is licensed under the [AGPL-3.0](LICENSE).
 
 For questions or inquiries, please contact DeepMapper2023@googlemail.com
 
----
-
-Made with 💜 by [Lasith-Niro](https://github.com/Lasith-Niro)
